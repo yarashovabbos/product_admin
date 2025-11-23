@@ -1,0 +1,45 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Samsung Galaxy S21",
+      "category": "Telefonlar",
+      "price": 8500000,
+      "quantity": 100,
+      "barcode": "167000000001",
+      "image": "/placeholder.svg?height=200&width=200",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Apple MacBook Pro",
+      "category": "Laptoplar",
+      "price": 25000000,
+      "quantity": 100,
+      "barcode": "167000000002",
+      "image": "/placeholder.svg?height=200&width=200",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Sony Headphones WH-1000XM4",
+      "category": "Audio",
+      "price": 3500000,
+      "quantity": 100,
+      "barcode": "167000000003",
+      "image": "/placeholder.svg?height=200&width=200",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "iPad Air",
+      "category": "Tabletlar",
+      "price": 15000000,
+      "quantity": 100,
+      "barcode": "167000000004",
+      "image": "/placeholder.svg?height=200&width=200",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "sales": []
+}
